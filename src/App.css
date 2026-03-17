@@ -1,38 +1,139 @@
-.App {
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+}
+
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
   text-align: center;
+  width: 350px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.card input {
+  width: 100%;
+  padding: 10px;
+  margin: 15px 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.card button {
+  padding: 10px 20px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.exam-layout {
+  height: 100vh;
   display: flex;
   flex-direction: column;
+}
+
+.header {
+  background: #1976d2;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+.timer {
+  background: red;
+  padding: 8px 15px;
+  border-radius: 20px;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  padding: 20px;
+}
+
+.question-panel {
+  flex: 3;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  margin-right: 20px;
+}
+
+.question-text {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+.option {
+  padding: 12px;
+  margin-bottom: 10px;
+  background: #f1f3f6;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option:hover {
+  background: #dbe9ff;
+}
+
+.option.selected {
+  background: #1976d2;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.nav-buttons button {
+  margin-right: 10px;
+  padding: 8px 15px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.submit-btn {
+  background: #e53935;
+  color: white;
 }
+
+.palette {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 10px;
+}
+
+.number {
+  padding: 10px;
+  background: #e0e0e0;
+  text-align: center;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.number.answered {
+  background: #4caf50;
+  color: white;
+}
+.number.answered { background: #4caf50; color: white; }
+.number.not-answered { background: #f44336; color: white; }
+.number.marked { background: #ffc107; color: black; }
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
